@@ -1,5 +1,3 @@
-# Editing the Website
-
 Editing the project's [website](https://uk-third-sector-database.github.io/) is slightly more tricky than editing the [landing blurb](https://github.com/uk-third-sector-database/docs/wiki/Editing-the-Account's-profile-page). Different headers and functionalities require _slightly_ different steps, so lets break them down step-by-step.
 
 ## Account
